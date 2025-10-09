@@ -18,6 +18,11 @@ export default function HomePage() {
       desc: "Explore how SGD updates weights using random samples.",
       link: "/stochastic-descent",
     },
+    {
+      title: "Linear Regression",
+      desc: "Explore how SGD updates weights using random samples.",
+      link: "/linear-regression",
+    },
   ];
 
   return (
