@@ -39,6 +39,33 @@ function CategorySection({ title, visualizers }) {
 export default function HomePage() {
   const categories = [
     {
+
+      title: "Essence of linear algebra",
+      visualizers: [
+        {
+          title: "Vectors",
+          desc: "Beginning the linear algebra series with the basics.",
+          link: "/vector",
+        },
+        // {
+        //   title: "Batch Gradient Descent",
+        //   desc: "Understand batch-based optimization and convergence.",
+        //   link: "/batch-descent",
+        // },
+        // {
+        //   title: "Stochastic Gradient Descent",
+        //   desc: "Explore how SGD updates weights using random samples.",
+        //   link: "/stochastic-descent",
+        // },
+        // {
+        //   title: "Loss & Cost Functions",
+        //   desc: "Learn how loss and cost functions measure prediction error.",
+        //   link: "/loss-functions",
+        // },
+      ],
+    },
+    {
+      
       title: "Basics",
       visualizers: [
         {
